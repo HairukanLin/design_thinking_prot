@@ -1,0 +1,12 @@
+.router-center {
+  min-height: calc(100vh - 80px); /* leaves space for the h1 */
+  display: flex;
+  align-items: center;     /* vertical center */
+  justify-content: center; /* horizontal center */
+}
+
+
+.center-button {
+  display: block;        /* key */
+  margin: 1rem auto;     /* auto left/right centers it */
+}

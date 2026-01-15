@@ -1,1 +1,38 @@
 /* You can add global styles to this file, and also import other style files */
+.center-button {
+  display: block;        /* key */
+  margin: 1rem auto;     /* auto left/right centers it */
+}
+
+
+.image-container {
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+@keyframes slideOutRight {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  80% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateX(100vw);
+    opacity: 0;
+  }
+}
+
+.slide-out-right {
+  animation: slideOutRight 3s ease-in forwards;
+}
