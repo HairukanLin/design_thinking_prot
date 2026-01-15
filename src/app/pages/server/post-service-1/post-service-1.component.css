@@ -1,0 +1,11 @@
+.image-container {
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
